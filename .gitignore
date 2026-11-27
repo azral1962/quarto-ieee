@@ -1,0 +1,41 @@
+# Quarto build & cache artifacts
+/.quarto/
+/_site/
+*_files/
+*.knit.md
+*.utf8.md
+
+# Generated outputs (keep template/ reference PDFs intact)
+/IEEEtran.cls
+/template.pdf
+/template.tex
+/template.log
+/template.aux
+/template.bbl
+/template.blg
+/template.out
+/template.toc
+/template.lof
+/template.lot
+/template.fls
+/template.fdb_latexmk
+/template.synctex.gz
+
+# General LaTeX temporary files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.Rproj.user/
+
+**/*.quarto_ipynb

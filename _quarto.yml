@@ -1,0 +1,9 @@
+project:
+  title: "quarto-ieee"
+  render:
+    - template.qmd
+
+format:
+  ieee-pdf:
+    keep-tex: false
+    pdf-engine: pdflatex
