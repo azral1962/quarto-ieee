@@ -2,6 +2,26 @@
 
 Quarto PDF format extension (`ieee-pdf`) and sample project built on top of the official IEEE **IEEEtran** (`v1.8b`) LaTeX class for IEEE Journals, Transactions, Conferences, and Technical Notes.
 
+## Installation
+
+**Start a new article from the template** (copies `template.qmd`, `references.bib`, `images/` and the extension):
+
+```bash
+quarto use template azral1962/quarto-ieee
+```
+
+**Add the format to an existing project:**
+
+```bash
+quarto add azral1962/quarto-ieee
+```
+
+Then set the format in your document YAML:
+
+```yaml
+format: ieee-pdf
+```
+
 ## Project Structure
 
 ```text
@@ -20,10 +40,10 @@ quarto-ieee/
 │           └── after-body.tex    # Optional \balance & author biographies
 ├── images/
 │   └── fig1.png                  # Sample figure / biography photo
-├── template/                     # Original official IEEEtran reference files (.tex, .pdf, .cls)
 ├── _quarto.yml                   # Quarto project configuration
 ├── template.qmd                  # Complete sample IEEE journal article in Quarto
 ├── references.bib                # Sample BibTeX bibliography
+├── LICENSE
 └── README.md
 ```
 

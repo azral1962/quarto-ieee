@@ -6,4 +6,3 @@ project:
 format:
   ieee-pdf:
     keep-tex: false
-    pdf-engine: pdflatex
